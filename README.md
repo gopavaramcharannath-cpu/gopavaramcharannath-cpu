@@ -1,16 +1,15 @@
-## Hi there 👋
+# Charan Gopavaram
 
-<!--
-**gopavaramcharannath-cpu/gopavaramcharannath-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Low-power VLSI · Digital design · Signal processing**
 
-Here are some ideas to get you started:
+I’m interested in how algorithms become digital circuits. One question drives my work with fixed-point arithmetic: **how few bits can a design use while keeping the output accurate?**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use MATLAB to compare fixed-point results with a floating-point reference. On the hardware side, I’m exploring how those numerical choices affect circuit area, timing and power.
+
+### What I’m learning
+
+| Area | Design questions |
+| --- | --- |
+| RTL design | Where should registers go to balance latency and clock speed? |
+| Low-power design | Which signals can stay stable when a block is idle? |
+| Verification | Which inputs expose overflow, rounding errors and boundary cases? |
