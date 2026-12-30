@@ -1,15 +1,24 @@
-# Charan Gopavaram
+# Charan Nath Reddy Gopavaram
 
-**Low-power VLSI · Digital design · Signal processing**
+**VLSI Design Verification (DV) · Design for Testability (DFT)**
 
-I’m interested in how algorithms become digital circuits. One question drives my work with fixed-point arithmetic: **how few bits can a design use while keeping the output accurate?**
+I’m pursuing a B.Tech in Electronics and Communication Engineering at Madanapalle Institute of Technology and Science, graduating in 2027. I’m looking for DV and DFT internships.
 
-I use MATLAB to compare fixed-point results with a floating-point reference. On the hardware side, I’m exploring how those numerical choices affect circuit area, timing and power.
+## Selected projects
 
-### What I’m learning
-
-| Area | Design questions |
+| Project | What the simulation showed |
 | --- | --- |
-| RTL design | Where should registers go to balance latency and clock speed? |
-| Low-power design | Which signals can stay stable when a block is idle? |
-| Verification | Which inputs expose overflow, rounding errors and boundary cases? |
+| [Signed Booth multiplier](https://github.com/gopavaramcharannath-cpu/booth-multiplier-verification) | Negating −32,768 exposed an overflow. After widening the accumulator and ALU to 17 bits, all 1,067 products matched the reference. |
+| [UART verification](https://github.com/gopavaramcharannath-cpu/uart-verification) | All 256 byte values passed serial framing and shared-clock loopback checks. A separate receiver test rejected an invalid stop bit. |
+| [Scan-chain fault injection](https://github.com/gopavaramcharannath-cpu/scan-chain-fault-injection) | A four-bit counter passed all 16 load, capture and unload patterns. The testbench detected all eight stuck-at faults modeled at the RTL register outputs. |
+
+Each repository includes RTL, a self-checking testbench, simulation logs, waveform diagrams and instructions to reproduce the results.
+
+## Technical skills
+
+- **RTL design** — Verilog, finite state machines, arithmetic datapaths and shift registers
+- **Verification** — SystemVerilog testbenches, boundary tests, reference comparisons and waveform analysis
+- **DFT practice** — Scan shift and capture, stuck-at fault injection and detection
+- **Tools** — Xilinx Vivado and Icarus Verilog
+
+**Next learning goals** — SystemVerilog assertions, functional coverage and automatic test pattern generation (ATPG).
